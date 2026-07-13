@@ -1,0 +1,15 @@
+
+> pokedex_project@1.0.0 dev
+> npx tsc && node dist/main.js
+
+Pokedex > Throwing a Pokeball at pidgey...
+Fetching Pokemon: pidgey
+pidgey was caught!
+You may now inspect it with the inspect command.
+Pokedex > Throwing a Pokeball at caterpie...
+Fetching Pokemon: caterpie
+caterpie was caught!
+You may now inspect it with the inspect command.
+Pokedex > Your Pokedex:
+ - pidgey
+ - caterpie
